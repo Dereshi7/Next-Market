@@ -79,3 +79,6 @@ const DeleteItem = (context) => {
 }
 
 export default DeleteItem
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/readsingle/${id}`, {cache: "no-store"})
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/delete/${context.params.id}`, {cache: "no-store"})

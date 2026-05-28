@@ -44,3 +44,5 @@ const ReadSingleItem = async(context) => {
 }
 
 export default ReadSingleItem
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/readsingle/${id}`, {cache: "no-store"})

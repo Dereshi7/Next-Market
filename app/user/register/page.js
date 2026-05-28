@@ -10,3 +10,5 @@ const Register = () => {
 }
 
 export default Register
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/user/register`, {cache: "no-store"})

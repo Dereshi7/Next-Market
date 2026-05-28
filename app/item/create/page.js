@@ -55,3 +55,5 @@ const CreateItem = () => {
 }
 
 export default CreateItem
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/create`, {cache: "no-store"})

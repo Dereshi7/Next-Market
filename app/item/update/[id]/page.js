@@ -17,3 +17,6 @@ const UpdateItem = (context) => {
 }
 
 export default UpdateItem
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/readsingle/${id}`, {cache: "no-store"})
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/update/${context.params.id}`, {cache: "no-store"})

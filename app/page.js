@@ -30,3 +30,5 @@ const ReadAllItems = async() => {
 } 
 
 export default ReadAllItems
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/item/readall`, {cache: "no-store"})

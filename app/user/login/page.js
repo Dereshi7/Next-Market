@@ -37,3 +37,5 @@ const Login = () => {
 }
 
 export default Login
+
+fetch(`${process.env.NEXT_PUBLIC_URL}/api/user/login`, {cache: "no-store"})
